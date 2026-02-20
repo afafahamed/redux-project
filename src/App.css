@@ -1,0 +1,23 @@
+/* Cards screen-te full width edukkaam ennu urappu varuthaan */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Page-inu oru nalla light background color nalkaan */
+body {
+  background-color: #f8f9fa;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.card {
+  transition: transform 0.2s; /* Mouse veykkumpol oru cherya effect */
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}

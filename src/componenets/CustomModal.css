@@ -1,0 +1,17 @@
+.modalBackground {
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+.modalContainer {
+  width: 400px;
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+}
